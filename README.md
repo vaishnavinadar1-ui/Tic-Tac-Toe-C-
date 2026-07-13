@@ -1,4 +1,4 @@
-Tic-Tac-Toe (C++)
+## Tic-Tac-Toe (C++)
 
 A simple two-player Tic-Tac-Toe game built using C++.
 
