@@ -38,18 +38,6 @@ This project demonstrates object-oriented programming concepts, game logic imple
 
 ---
 
-## Project Structure
-
-```
-Tic-Tac-Toe/
-├── main.cpp
-├── TicTacToe.h
-├── TicTacToe.cpp
-└── README.md
-```
-
----
-
 ## How to Run
 
 1. Clone the repository.
