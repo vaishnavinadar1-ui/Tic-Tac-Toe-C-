@@ -1,30 +1,36 @@
-## Tic-Tac-Toe (C++)
+# Tic-Tac-Toe Game 
 
-A simple two-player Tic-Tac-Toe game built using C++.
+## Overview
 
-Features
+Tic-Tac-Toe is a simple two-player console-based game developed using C++. The game allows two players to compete by placing their symbols on a 3x3 board and automatically checks for winning conditions or a draw.
 
-. Two-player game
-. Win and draw detection
-. Player names
-. Console-based gameplay
+This project demonstrates object-oriented programming concepts, game logic implementation, and structured code organization using C++.
 
-Concepts Used
+---
 
-. Classes and Objects
-. Constructors
-. Functions
-. Arrays
-. Loops
-. Conditionals
+## Features
 
-How to Run
+- Two-player gameplay
+- Player name input
+- Interactive console-based interface
+- Automatic win detection
+- Draw detection
+- Turn-based gameplay
+- Board management
 
-Compile:
+---
 
-g++ main.cpp Player.cpp Board.cpp Game.cpp -o game
+## Concepts Used
 
-Run:
+- C++ Classes and Objects
+- Constructors
+- Functions
+- Arrays
+- Loops
+- Conditional Statements
+- Object-Oriented Programming (OOP)
+- Header and Source File Organization
 
-./game
+---
+
 
